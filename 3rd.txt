@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>flipkart</title>
+    <link rel="stylesheet" href="design.css">
+</head>
+<body>
+    <div class="navbar">
+        <div class="logo">
+            <img src="logo.svg" alt="">
+        </div>
+        <div class="search">
+            <div class="searchbar">
+                <span>
+                    <input type="text" placeholder="Search for products, brands and more" size="40">
+        <input type="submit" value="Search">
+                <input type="search" placeholder="searchfor products,Brand & more.">
+                </span>
+        </div>
+        <div class="links">
+            <a href=""class="icon-button active">
+                <img src="user.svg" alt="">
+                <span>Login</span>
+            </a>
+            <a href=""class="icon-button">
+                <img src="cart.svg" alt="">
+                <span>cart</span>
+            </a>
+            <a href=""class="icon-button">
+                <img src="shop.svg" alt="">
+                <span>Become a seller</span>
+            </a>
+            <a href=""class="icon-button">
+                <img src="more.svg" alt="">
+            </a>
+            <div class="container">
+    <div class="card">
+        <img src="moblies&tablets.png">
+        <p>Mobiles</p>
+    </div>
+
+    <div class="card">
+        <img src="fashions.png">
+        <p>Fashion</p>
+    </div>
+
+    <div class="card">
+        <img src="electronics.png">
+        <p>Electronics</p>
+    </div>
+    <div class="card">
+        <img src="applications.jpg">
+        <p>applications</p>
+    </div>
+    <div class="card">
+        <img src="home and furniture.png">
+        <p>home and furniture</p>
+    </div>
+*{
+    margin: 0;
+}
+
+body{
+    background-color: rgb(220, 219, 219);
+}
+
+.navbar{
+    flex:1;
+    display: flex;
+    background-color: white;
+    padding: 50px 5%;
+    align-items: last baseline;
+    gap:20px;
+    justify-content: space-between;
+}
+.searchbar{
+    background-color: #f0f5ff;
+    flex:1;
+    display: flex;
+    align-items: center;
+    padding:10px 20px;
+}
+.searchbar>input[type="search"]{
+    border:0;
+    outline: 0;
+    font-size: 20px;
+    font-weight: 200px;
+    background-color: transparent;
+}
+.links{
+    flex:1;
+    display:flex;
+}
+.iinks>a{
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    font-size: 20px;
+    font-family: sans-serif;
+    color: rgb(75,74, 74);
+}
+.active{
+    background-color:lightgreen;
+    size: 10px;
+}
+.container {
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+}
+
+            
+    
+
+
